@@ -1,6 +1,0 @@
-6;N/A;nulo_o_no_valido
-9;carmen;sin_apellido
-11;null;nulo_o_no_valido
-14;  -  ;nulo_o_no_valido
-17;?;nulo_o_no_valido
-21;None;nulo_o_no_valido
