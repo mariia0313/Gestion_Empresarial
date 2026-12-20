@@ -1,0 +1,66 @@
+origen;motivo;fila
+A;cliente_inexistente;{'id_venta': 'A00017', 'fecha': '2023-01-12', 'cliente_id': 'C042', 'producto_id': 'P006', 'cantidad': '9', 'precio_unitario': '340.29', 'pais': 'IT'}
+A;cliente_inexistente;{'id_venta': 'A00027', 'fecha': '2023-12-30', 'cliente_id': 'C041', 'producto_id': 'P010', 'cantidad': '9', 'precio_unitario': '211.18', 'pais': 'ES'}
+A;cliente_inexistente;{'id_venta': 'A00031', 'fecha': '2023-02-17', 'cliente_id': 'C041', 'producto_id': 'P019', 'cantidad': '2', 'precio_unitario': '310.0', 'pais': 'IT'}
+A;cliente_inexistente;{'id_venta': 'A00059', 'fecha': '2024-07-28', 'cliente_id': 'C042', 'producto_id': 'P001', 'cantidad': '2', 'precio_unitario': '269.23', 'pais': 'IT'}
+A;cliente_inexistente;{'id_venta': 'A00060', 'fecha': '2023-09-04', 'cliente_id': 'C042', 'producto_id': 'P020', 'cantidad': '10', 'precio_unitario': '101.31', 'pais': 'ES'}
+B;cantidad_invalida;{'id venta': 'B00001', 'fecha': '29/11/2024', 'cliente': 'C021', 'producto': 'P013', 'unidades': '2', 'precio': '157,42', 'pais': 'PT'}
+B;cantidad_invalida;{'id venta': 'B00002', 'fecha': '26/01/2023', 'cliente': 'C034', 'producto': 'P012', 'unidades': '9', 'precio': '322,11', 'pais': 'IT'}
+B;cantidad_invalida;{'id venta': 'B00003', 'fecha': '13/05/2024', 'cliente': 'C003', 'producto': 'P010', 'unidades': '11', 'precio': '81,04', 'pais': 'España'}
+B;cantidad_invalida;{'id venta': 'B00004', 'fecha': '09/04/2023', 'cliente': 'C011', 'producto': 'P018', 'unidades': '9', 'precio': '7,9', 'pais': 'España'}
+B;cliente_inexistente;{'id venta': 'B00005', 'fecha': '04/08/2023', 'cliente': 'C041', 'producto': 'P007', 'unidades': '11', 'precio': '172,56', 'pais': 'España'}
+B;cantidad_invalida;{'id venta': 'B00006', 'fecha': '30/07/2023', 'cliente': 'C035', 'producto': 'P014', 'unidades': '11', 'precio': '327,62', 'pais': 'España'}
+B;cantidad_invalida;{'id venta': 'B00007', 'fecha': '07/06/2023', 'cliente': 'C002', 'producto': 'P015', 'unidades': '12', 'precio': '136,03', 'pais': 'España'}
+B;cantidad_invalida;{'id venta': 'B00008', 'fecha': '17/03/2023', 'cliente': 'C004', 'producto': 'P006', 'unidades': '5', 'precio': '225,44', 'pais': 'FR'}
+B;cantidad_invalida;{'id venta': 'B00009', 'fecha': '22/09/2023', 'cliente': 'C027', 'producto': 'P013', 'unidades': '8', 'precio': '253,94', 'pais': 'IT'}
+B;cantidad_invalida;{'id venta': 'B00010', 'fecha': '20/11/2023', 'cliente': 'C002', 'producto': 'P013', 'unidades': '11', 'precio': '51,73', 'pais': 'España'}
+B;cantidad_invalida;{'id venta': 'B00011', 'fecha': '18/10/2024', 'cliente': 'C040', 'producto': 'P003', 'unidades': '12', 'precio': '236,32', 'pais': 'España'}
+B;cantidad_invalida;{'id venta': 'B00012', 'fecha': '02/01/2024', 'cliente': 'C033', 'producto': 'P004', 'unidades': '5', 'precio': '315,82', 'pais': 'PT'}
+B;cantidad_invalida;{'id venta': 'B00013', 'fecha': '13/09/2024', 'cliente': 'C006', 'producto': 'P010', 'unidades': '8', 'precio': '155,66', 'pais': 'España'}
+B;cantidad_invalida;{'id venta': 'B00014', 'fecha': '30/04/2024', 'cliente': 'C011', 'producto': 'P018', 'unidades': '4', 'precio': '58,87', 'pais': 'IT'}
+B;cantidad_invalida;{'id venta': 'B00015', 'fecha': '12/07/2024', 'cliente': 'C019', 'producto': 'P005', 'unidades': '5', 'precio': '272,53', 'pais': 'PT'}
+B;cantidad_invalida;{'id venta': 'B00016', 'fecha': '12/01/2023', 'cliente': 'C036', 'producto': 'P018', 'unidades': '3', 'precio': '53,68', 'pais': 'España'}
+B;cantidad_invalida;{'id venta': 'B00017', 'fecha': '09/08/2024', 'cliente': 'C039', 'producto': 'P013', 'unidades': '9', 'precio': '221,27', 'pais': 'España'}
+B;cantidad_invalida;{'id venta': 'B00018', 'fecha': '09/11/2023', 'cliente': 'C014', 'producto': 'P012', 'unidades': '4', 'precio': '168,0', 'pais': 'FR'}
+B;cantidad_invalida;{'id venta': 'B00019', 'fecha': '14/06/2023', 'cliente': 'C012', 'producto': 'P008', 'unidades': '10', 'precio': '334,73', 'pais': 'FR'}
+B;cantidad_invalida;{'id venta': 'B00020', 'fecha': '28/04/2023', 'cliente': 'C012', 'producto': 'P019', 'unidades': '1', 'precio': '341,3', 'pais': 'IT'}
+B;cantidad_invalida;{'id venta': 'B00021', 'fecha': '22/10/2024', 'cliente': 'C036', 'producto': 'P003', 'unidades': '5', 'precio': '270,32', 'pais': 'PT'}
+B;cantidad_invalida;{'id venta': 'B00022', 'fecha': '11/04/2023', 'cliente': 'C013', 'producto': 'P019', 'unidades': '8', 'precio': '380,86', 'pais': 'PT'}
+B;cliente_inexistente;{'id venta': 'B00023', 'fecha': '12/05/2023', 'cliente': 'C042', 'producto': 'P008', 'unidades': '2', 'precio': '117,63', 'pais': 'España'}
+B;cantidad_invalida;{'id venta': 'B00024', 'fecha': '18/07/2023', 'cliente': 'C021', 'producto': 'P016', 'unidades': '8', 'precio': '134,7', 'pais': 'PT'}
+B;cantidad_invalida;{'id venta': 'B00025', 'fecha': '21/08/2024', 'cliente': 'C010', 'producto': 'P019', 'unidades': '10', 'precio': '148,97', 'pais': 'PT'}
+B;cantidad_invalida;{'id venta': 'B00026', 'fecha': '14/03/2024', 'cliente': 'C011', 'producto': 'P001', 'unidades': '6', 'precio': '102,24', 'pais': 'FR'}
+B;cantidad_invalida;{'id venta': 'B00027', 'fecha': '18/10/2024', 'cliente': 'C028', 'producto': 'P009', 'unidades': '6', 'precio': '58,05', 'pais': 'PT'}
+B;cantidad_invalida;{'id venta': 'B00028', 'fecha': '06/05/2024', 'cliente': 'C030', 'producto': 'P015', 'unidades': '6', 'precio': '311,03', 'pais': 'IT'}
+B;cantidad_invalida;{'id venta': 'B00029', 'fecha': '18/07/2024', 'cliente': 'C007', 'producto': 'P006', 'unidades': '11', 'precio': '244,62', 'pais': 'PT'}
+B;cantidad_invalida;{'id venta': 'B00030', 'fecha': '24/05/2023', 'cliente': 'C035', 'producto': 'P007', 'unidades': '5', 'precio': '294,75', 'pais': 'España'}
+B;cantidad_invalida;{'id venta': 'B00031', 'fecha': '19/03/2023', 'cliente': 'C002', 'producto': 'P017', 'unidades': '11', 'precio': '17,32', 'pais': 'IT'}
+B;cantidad_invalida;{'id venta': 'B00032', 'fecha': '27/08/2024', 'cliente': 'C014', 'producto': 'P002', 'unidades': '9', 'precio': '107,94', 'pais': 'IT'}
+B;cantidad_invalida;{'id venta': 'B00033', 'fecha': '31/10/2024', 'cliente': 'C010', 'producto': 'P012', 'unidades': '7', 'precio': '93,21', 'pais': 'PT'}
+B;cantidad_invalida;{'id venta': 'B00034', 'fecha': '18/05/2023', 'cliente': 'C030', 'producto': 'P017', 'unidades': '9', 'precio': '40,77', 'pais': 'PT'}
+B;cantidad_invalida;{'id venta': 'B00035', 'fecha': '29/05/2024', 'cliente': 'C001', 'producto': 'P008', 'unidades': '10', 'precio': '275,24', 'pais': 'FR'}
+B;cantidad_invalida;{'id venta': 'B00036', 'fecha': '01/04/2024', 'cliente': 'C011', 'producto': 'P006', 'unidades': '10', 'precio': '379,74', 'pais': 'FR'}
+B;cantidad_invalida;{'id venta': 'B00037', 'fecha': '10/05/2024', 'cliente': 'C023', 'producto': 'P002', 'unidades': '4', 'precio': '305,78', 'pais': 'FR'}
+B;cantidad_invalida;{'id venta': 'B00038', 'fecha': '06/03/2023', 'cliente': 'C017', 'producto': 'P012', 'unidades': '4', 'precio': '21,91', 'pais': 'FR'}
+B;cantidad_invalida;{'id venta': 'B00039', 'fecha': '14/06/2024', 'cliente': 'C024', 'producto': 'P013', 'unidades': '8', 'precio': '367,57', 'pais': 'España'}
+B;cliente_inexistente;{'id venta': 'B00040', 'fecha': '10/02/2023', 'cliente': 'C042', 'producto': 'P011', 'unidades': '2', 'precio': '282,98', 'pais': 'PT'}
+B;cantidad_invalida;{'id venta': 'B00041', 'fecha': '27/09/2023', 'cliente': 'C038', 'producto': 'P018', 'unidades': '10', 'precio': '73,67', 'pais': 'IT'}
+B;cantidad_invalida;{'id venta': 'B00042', 'fecha': '10/01/2024', 'cliente': 'C038', 'producto': 'P003', 'unidades': '9', 'precio': '104,38', 'pais': 'FR'}
+B;cantidad_invalida;{'id venta': 'B00043', 'fecha': '12/06/2024', 'cliente': 'C026', 'producto': 'P012', 'unidades': '6', 'precio': '197,31', 'pais': 'IT'}
+B;cantidad_invalida;{'id venta': 'B00044', 'fecha': '10/09/2024', 'cliente': 'C001', 'producto': 'P017', 'unidades': '3', 'precio': '178,76', 'pais': 'FR'}
+B;cantidad_invalida;{'id venta': 'B00045', 'fecha': '20/03/2023', 'cliente': 'C033', 'producto': 'P009', 'unidades': '4', 'precio': '64,34', 'pais': 'FR'}
+B;cantidad_invalida;{'id venta': 'B00046', 'fecha': '06/01/2024', 'cliente': 'C039', 'producto': 'P004', 'unidades': '11', 'precio': '95,99', 'pais': 'PT'}
+B;cantidad_invalida;{'id venta': 'B00047', 'fecha': '27/04/2023', 'cliente': 'C031', 'producto': 'P016', 'unidades': '8', 'precio': '88,23', 'pais': 'FR'}
+B;cantidad_invalida;{'id venta': 'B00048', 'fecha': '24/10/2024', 'cliente': 'C027', 'producto': 'P001', 'unidades': '4', 'precio': '22,04', 'pais': 'FR'}
+B;cliente_inexistente;{'id venta': 'B00049', 'fecha': '18/05/2023', 'cliente': 'C041', 'producto': 'P017', 'unidades': '1', 'precio': '356,87', 'pais': 'FR'}
+B;cantidad_invalida;{'id venta': 'B00050', 'fecha': '27/02/2023', 'cliente': 'C011', 'producto': 'P009', 'unidades': '3', 'precio': '209,07', 'pais': 'IT'}
+B;cantidad_invalida;{'id venta': 'B00051', 'fecha': '05/09/2024', 'cliente': 'C037', 'producto': 'P001', 'unidades': '12', 'precio': '292,55', 'pais': 'PT'}
+B;cantidad_invalida;{'id venta': 'B00052', 'fecha': '29/03/2023', 'cliente': 'C014', 'producto': 'P015', 'unidades': '10', 'precio': '397,15', 'pais': 'IT'}
+B;cantidad_invalida;{'id venta': 'B00053', 'fecha': '24/06/2023', 'cliente': 'C015', 'producto': 'P014', 'unidades': '10', 'precio': '61,37', 'pais': 'FR'}
+B;cantidad_invalida;{'id venta': 'B00054', 'fecha': '30/09/2024', 'cliente': 'C033', 'producto': 'P009', 'unidades': '3', 'precio': '291,05', 'pais': 'PT'}
+B;cantidad_invalida;{'id venta': 'B00055', 'fecha': '09/04/2024', 'cliente': 'C039', 'producto': 'P019', 'unidades': '2', 'precio': '95,78', 'pais': 'IT'}
+B;cantidad_invalida;{'id venta': 'B00056', 'fecha': '16/05/2023', 'cliente': 'C007', 'producto': 'P001', 'unidades': '4', 'precio': '211,47', 'pais': 'IT'}
+B;cantidad_invalida;{'id venta': 'B00057', 'fecha': '03/06/2023', 'cliente': 'C039', 'producto': 'P004', 'unidades': '3', 'precio': '192,97', 'pais': 'España'}
+B;cantidad_invalida;{'id venta': 'B00058', 'fecha': '28/06/2024', 'cliente': 'C033', 'producto': 'P004', 'unidades': '2', 'precio': '195,49', 'pais': 'FR'}
+B;cantidad_invalida;{'id venta': 'B00059', 'fecha': '09/09/2024', 'cliente': 'C035', 'producto': 'P001', 'unidades': '11', 'precio': '261,45', 'pais': 'IT'}
+B;cantidad_invalida;{'id venta': 'B00060', 'fecha': '15/01/2024', 'cliente': 'C003', 'producto': 'P017', 'unidades': '7', 'precio': '95,65', 'pais': 'IT'}
